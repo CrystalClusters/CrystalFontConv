@@ -1,0 +1,12 @@
+/out/
+/release/
+/tmp/
+toolchain
+*.zip
+.*/
+# 将 VS Code 工程配置纳入版本管理
+!.vscode/
+!.vscode/**
+*.keystore
+*.jks
+android_signing.mc
